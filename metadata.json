@@ -1,0 +1,6 @@
+{
+  "name": "القصب الأفضل في علبة شيك — THE BEST SUGARCANE",
+  "description": "متجر إلكتروني لبيع القصب المقشر والمقطع طازجًا وجاهزًا للأكل في علب أنيقة داخل مصر بأعلى معايير النظافة والجودة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

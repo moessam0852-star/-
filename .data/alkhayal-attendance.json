@@ -1,0 +1,121 @@
+{
+  "employees": [
+    {
+      "id": "emp-mustafa-1",
+      "name": "مصطفى عصام حماده",
+      "role": "موظف مبيعات",
+      "department": "المبيعات",
+      "phone": "",
+      "shiftStart": "10:00",
+      "shiftEnd": "22:00",
+      "monthlySalary": 3500,
+      "dailyRate": 116.67,
+      "avatarUrl": "",
+      "active": true
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-2026-12-01-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-01",
+      "checkIn": "2026-12-01T08:00:00.000Z",
+      "checkOut": "2026-12-01T20:00:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 10
+    },
+    {
+      "id": "log-2026-12-02-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-02",
+      "checkIn": "2026-12-02T08:03:00.000Z",
+      "checkOut": "2026-12-02T20:00:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 12
+    },
+    {
+      "id": "log-2026-12-03-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-03",
+      "checkIn": "2026-12-03T08:00:00.000Z",
+      "checkOut": "2026-12-03T20:05:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 9
+    },
+    {
+      "id": "log-2026-12-04-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-04",
+      "checkIn": "2026-12-04T08:05:00.000Z",
+      "checkOut": "2026-12-04T20:00:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 14
+    },
+    {
+      "id": "log-2026-12-05-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-05",
+      "checkIn": "2026-12-05T08:02:00.000Z",
+      "checkOut": "2026-12-05T20:00:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 11
+    },
+    {
+      "id": "log-2026-12-06-emp-mustafa-1",
+      "employeeId": "emp-mustafa-1",
+      "date": "2026-12-06",
+      "checkIn": "2026-12-06T08:04:00.000Z",
+      "checkOut": "2026-12-06T20:00:00.000Z",
+      "breakStart": null,
+      "totalBreakMinutes": 30,
+      "lateMinutes": 0,
+      "status": "checked_out",
+      "note": "حضور تلقائي عبر الموقع (GPS)",
+      "locationVerified": true,
+      "checkInDistanceMeters": 8
+    }
+  ],
+  "settings": {
+    "shopName": "الخيال للموبايلات",
+    "branchName": "الفرع الرئيسي",
+    "gracePeriodMinutes": 15,
+    "currency": "ج.م",
+    "defaultMonthlySalary": 3500,
+    "defaultDailyRate": 116.67,
+    "location": {
+      "enabled": true,
+      "label": "بالقرب من 3779+Q9F ChocoLand، النزهة، السكاكيني، حي الظاهر، محافظة القاهرة 4336023",
+      "plusCode": "3779+Q9F",
+      "lat": 30.064438,
+      "lng": 31.268422,
+      "radiusMeters": 150,
+      "requireGeofenceForCheckIn": true,
+      "autoCheckInOnArrival": true
+    }
+  }
+}
